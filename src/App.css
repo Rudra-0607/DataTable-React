@@ -1,0 +1,253 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8fafc;
+}
+
+/* Main Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+/* Title */
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1e293b;
+  text-align: center;
+}
+
+/* Summary Text */
+.summary {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+/* Controls Section */
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search-container {
+  flex: 1;
+  min-width: 250px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.filter-select {
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+  min-width: 180px;
+  transition: border-color 0.2s ease;
+}
+
+.filter-select.sort-direction {
+  min-width: 160px;
+}
+
+.filter-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Table Container */
+.table-container {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Employee Table */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.header-row {
+  background-color: #1e293b;
+  color: white;
+}
+
+.table-header {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.table-header:hover {
+  background-color: #334155;
+}
+
+.even-row {
+  background-color: #f8fafc;
+}
+
+.odd-row {
+  background-color: white;
+}
+
+.even-row:hover,
+.odd-row:hover {
+  background-color: #f1f5f9;
+}
+
+.table-cell {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Department Badges */
+.department-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.department-badge.engineering {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.department-badge.marketing {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.department-badge.hr {
+  background-color: #e8f5e8;
+  color: #388e3c;
+}
+
+.department-badge.finance {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.department-badge.sales {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.department-badge.operations {
+  background-color: #f1f8e9;
+  color: #689f38;
+}
+
+/* No Results Message */
+.no-results {
+  text-align: center;
+  padding: 48px;
+  color: #64748b;
+  font-size: 16px;
+  background-color: white;
+  border-radius: 8px;
+  margin-top: 24px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .title {
+    font-size: 24px;
+  }
+  
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  
+  .search-container {
+    min-width: unset;
+  }
+  
+  .filter-select {
+    min-width: unset;
+  }
+  
+  .filter-select.sort-direction {
+    min-width: unset;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .employee-table {
+    min-width: 600px;
+  }
+  
+  .table-header,
+  .table-cell {
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+  
+  .department-badge {
+    font-size: 10px;
+    padding: 2px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+  
+  .title {
+    font-size: 20px;
+  }
+  
+  .table-header,
+  .table-cell {
+    padding: 8px 6px;
+  }
+}
